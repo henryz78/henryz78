@@ -84,6 +84,14 @@ object Henry {
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=henryz78&theme=tokyonight&utcOffset=8" alt="Productive time" />
 </p>
 
+## AI usage
+
+<p align="center">
+  <a href="https://tokens.ci/u/henryz78"><img src="https://tokens.ci/api/embed/henryz78/svg?tokens=compact&cost=compact" alt="Tokens Stats" /></a>
+</p>
+
+<br />
+
 <!-- 这条蛇由 .github/workflows/snake.yml 每 12 小时自动生成一次，第一次要手动运行一下 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henryz78/henryz78/output/github-snake-dark.svg" />
