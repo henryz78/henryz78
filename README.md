@@ -1,5 +1,5 @@
 <!-- 顶部横幅：text= 是大标题，desc= 是副标题，空格写成 %20 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=160&text=Henry&fontSize=60&fontColor=c0caf5&fontAlignY=40&desc=Android%20%C2%B7%20Web%20%C2%B7%20AI&descSize=18&descAlignY=68&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,100:3d59a1&height=200&text=Henry&fontSize=64&fontColor=c0caf5&fontAlignY=35&desc=Android%20%C2%B7%20Web%20%C2%B7%20AI&descSize=18&descAlignY=58&animation=fadeIn" />
 
 <!-- 终端风格打字机：改 lines= 后面的文字就能换内容，句子之间用 ; 分隔，空格写成 + -->
 <p align="center">
@@ -100,4 +100,4 @@ object Henry {
 </picture>
 
 <!-- 底部横幅 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24243e,50:302b63,100:0f0c29&height=60&section=footer&text=Thanks%20for%20stopping%20by&fontSize=18&fontColor=c0caf5&fontAlignY=55" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:3d59a1&height=60&section=footer&text=Thanks%20for%20stopping%20by&fontSize=18&fontColor=c0caf5&fontAlignY=55" />
